@@ -1,0 +1,220 @@
+html, body, h1, h2, h3, p, a, ul, ol, li, figure, figcaption,table, th, td,article{
+	margin: 0;
+}
+body{
+	background-color: #2d2524;
+}
+nav{
+	grid-area:nav;
+	background-color: #4f3f3d;
+	padding: 10px;
+	color: white;
+	border-radius: 10px;
+}
+nav ul{
+	list-style: none;
+	padding-left: 0;
+	margin-top: 15px;
+}
+nav ul li{
+	margin-bottom: 20px;
+}
+nav ul a::before{
+	content: "▶";
+	color: #4f3f3d;
+	margin-right: 10px;
+}
+#description{
+	grid-area:description;
+	background-color: #4f3f3d;
+	padding: 15px;
+	color: white;
+	border-radius: 10px;
+}
+
+#description figure{
+	background-color: rgb(248, 239, 203);
+	border-radius: 10px;
+	padding: 10px;
+	margin: 15px 0;
+	text-align: center;
+	color: #4f3f3d;
+}
+#description figure figcaption{
+	margin-top: 10px;
+	font-size: 0.8em;
+}
+#description li{
+	margin-bottom: 15px;
+	background-color: rgb(248, 239, 203);
+	border-radius: 10px;
+	padding: 10px;
+	color: #4f3f3d;
+}
+#description li span{
+	font-weight: bold;
+}
+#description ul li img{
+	vertical-align: middle;
+}
+#description ol{
+	padding-left: 20px;
+}
+#description ol li{
+	margin-bottom: 0px;
+}
+#wrapper{
+	width: 1300px;
+	margin-left: auto;
+	margin-right: auto;
+	display: grid;
+	grid-template-columns: 1fr 3fr 1fr;
+	grid-template-rows: auto auto auto auto auto 120px;
+	grid-template-areas : "header header header"
+						  "nav main description"
+						  "nav table-evo description"
+						  "nav imagerie description"
+						  "nav cartes-jeu description"
+						  "footer footer footer";
+	background-color: rgb(243, 238, 220);
+	padding: 20px;
+}	
+article{
+	grid-area:main;
+	margin: 0 15px;
+}
+
+article p, article h2, article h3{
+	margin-bottom: 10px;
+}
+
+#tableau-evo{
+	grid-area:table-evo;
+}
+#tableau-evo h2{
+	margin: 30px 15px 20px 15px;
+}
+#tableau-evo table{
+	margin: 10px auto;
+	padding: 10px;
+	border: 2px solid #4f3f3d;
+	border-radius: 10px;
+	background-color: #4f3f3d;
+}
+#tableau-evo table img{
+	vertical-align: middle;
+}
+#tableau-evo th, #tableau-evo td{
+	border: 2px solid black;
+	text-align: center;
+	border-radius: 10px;
+	padding: 10px;
+	background-color: rgb(248, 239, 203);
+}
+#imagerie{
+	grid-area:imagerie;
+	margin: 0 15px;
+}
+
+#imagerie h2{
+	margin: 30px 0 20px 0;
+}
+
+#imagerie table{
+	margin: 30px auto;
+	background-color: #4f3f3d;
+	border: 2px solid #4f3f3d;
+	border-radius: 10px;
+	padding: 10px;
+}
+
+#imagerie th, #imagerie td{
+	border: 2px solid black;
+	text-align: center;
+	border-radius: 10px;
+	padding: 10px;
+	background-color: rgb(248, 239, 203);
+}
+
+#imagerie table img{
+	vertical-align: middle;
+}
+
+#noctali-pokedex{
+	border-radius: 10px;
+}
+
+#cartes{
+	display : grid;
+	grid-template-columns: 1fr 1fr;
+	grid-template-rows: auto auto;
+	grid-template-areas : "carte1 carte2"
+					  	"carte3 carte4";
+	grid-area:cartes-jeu;
+	justify-items: center;
+}
+#cartes figure{
+	margin-bottom: 30px;
+	text-align: center;
+}
+#cartes figcaption{
+	margin-top: 10px;
+	font-size: 0.9em;
+}
+#carte1{
+	grid-area:carte1;
+}
+#carte2{
+	grid-area:carte2;
+}
+#carte3{
+	grid-area:carte3;
+}
+#carte4{
+	grid-area:carte4;
+}
+
+#cartes-de-jeu{
+	margin: 30px 15px;
+}
+
+#cartes-de-jeu h2{
+	margin-bottom: 20px;
+}
+header{
+	grid-area:header;
+	border-bottom: 2px solid black;
+	padding-bottom: 10px;
+	margin-bottom: 20px;
+}
+
+footer{
+	grid-area:footer;
+	border-top: 2px solid black;
+	margin-top: 20px;
+	padding-top: 10px;
+}
+footer h2{
+	margin-bottom: 10px;
+}
+footer li{
+	font-size: 0.9em;
+	margin-bottom: 10px;
+}
+#description ul{
+	list-style: none;
+	padding-left: 0;
+}
+nav a{
+	color: #4f3f3d;
+	text-decoration: none;
+	font-weight: bold;
+	background-color: rgb(248, 239, 203);
+	border-radius: 30px;
+	padding: 10px;
+	display: block;
+}
+nav a:hover{
+	background-color: #ab8681;
+	color: white;
+}
